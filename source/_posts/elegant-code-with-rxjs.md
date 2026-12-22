@@ -135,7 +135,7 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 fromEvent(picker, 'click').pipe(
-	map(event => event.target)
+  map(event => event.target)
 )
 ```
 
@@ -149,7 +149,7 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 fromEvent(picker, 'click').pipe(
-	pluck('target')
+  pluck('target')
 )
 ```
 
@@ -163,7 +163,7 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 fromEvent(picker, 'click').pipe(
-	map(event => event.target),
+  map(event => event.target),
   filter(element => element.tagName === 'INPUT')
 )
 ```
@@ -178,7 +178,7 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 const color$ = fromEvent(picker, 'click').pipe(
-	map(event => event.target),
+  map(event => event.target),
   filter(element => element.tagName === 'INPUT'),
   map(element => element.value)
 )
@@ -208,7 +208,7 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 const color$ = fromEvent(picker, 'click').pipe(
-	map(event => event.target),
+  map(event => event.target),
   filter(element => element.tagName === 'INPUT'),
   map(element => element.value)
 )
@@ -235,15 +235,15 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 const color$ = fromEvent(picker, 'click').pipe(
-	map(event => event.target),
+  map(event => event.target),
   filter(element => element.tagName === 'INPUT'),
   map(element => element.value)
 )
 
 color$
   .pipe(pairwise())
-	.subscribe(([previous, current]) => {
-		navbar.classList.replace(`navbar-${previous}`, `navbar-${current}`)
+  .subscribe(([previous, current]) => {
+    navbar.classList.replace(`navbar-${previous}`, `navbar-${current}`)
   })
 ```
 
@@ -273,15 +273,15 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 const color$ = fromEvent(picker, 'click').pipe(
-	map(event => event.target),
+  map(event => event.target),
   filter(element => element.tagName === 'INPUT'),
   map(element => element.value)
 )
 
 merge(of(init), color$)
   .pipe(pairwise())
-	.subscribe(([previous, current]) => {
-		navbar.classList.replace(`navbar-${previous}`, `navbar-${current}`)
+  .subscribe(([previous, current]) => {
+    navbar.classList.replace(`navbar-${previous}`, `navbar-${current}`)
   })
 ```
 
@@ -323,7 +323,7 @@ RxJS 同样提供了 `partition` 函数，含义和用法也类似。
 import { partition } from 'rxjs'
 
 const [light$, dark$] = partition(
-	color$,
+  color$,
   color => ['light', 'warning', 'white', 'orange', 'lime'].includes(color)
 )
 ```
@@ -355,19 +355,19 @@ const navbar = document.querySelector('.wrapper > nav')
 const picker = document.querySelector('#navbar-color-picker')
 
 const color$ = fromEvent(picker, 'click').pipe(
-	map(event => event.target),
+  map(event => event.target),
   filter(element => element.tagName === 'INPUT'),
   map(element => element.value)
 )
 
 merge(of(init), color$)
   .pipe(pairwise())
-	.subscribe(([previous, current]) => {
-		navbar.classList.replace(`navbar-${previous}`, `navbar-${current}`)
+  .subscribe(([previous, current]) => {
+    navbar.classList.replace(`navbar-${previous}`, `navbar-${current}`)
   })
 
 const [light$, dark$] = partition(
-	color$,
+  color$,
   color => ['light', 'warning', 'white', 'orange', 'lime'].includes(color)
 )
 light$.subscribe(() => {
