@@ -8,7 +8,7 @@ tags:
 
 不知不觉，又一年过去了。一年里发生的事，就像在昨天一样。总的来说，今年的收获还是有不少的。
 
-> 2017 的总结在 [这里](./summary-of-2017.html)
+> 2017 的总结在 [这里](./summary-of-2017.md)
 
 ## GitHub 活动 & Coding
 
@@ -58,7 +58,7 @@ tags:
 
 这里补充介绍一下 [rize](https://www.npmjs.com/package/rize) 这个 npm 包。它是我于今年 2 月的时候创建的，当时做这个主要是想给 _曾经_ 的 Blessing Skin v4 进行集成测试。虽然 `puppeteer` 的出现极大地简化了 Headless Chrome 的使用，但是它的 API 使用起来还是有点啰嗦和麻烦，同时看到 Laravel Dusk 那优雅的 API 设计，于是我借鉴了 Laravel Dusk 的 API 设计同时加入我自己的想法，随后创建了这个工具。截至 2018 年 12 月 31 日，[rize](https://github.com/g-plane/rize) 已获得 79 个 stars。虽然到了后面，曾经的 Blessing Skin v4 因为在改动上过于激进导致向前兼容太难做，还没完成就已经被我废弃了（实际上源码已经被我删除），以至于后来以相对更渐进的方式来更新 Blessing Skin 的技术栈，[rize](https://github.com/g-plane/rize) 也因此没有被用于 Blessing Skin v4 的测试中。因为当初创建 [rize](https://github.com/g-plane/rize) 是为了给 Blessing Skin v4 添加集成测试，因此它的定位是测试。
 
-[这里](https://blog.gplane.win/posts/introducing-rize.html) 有一篇关于 [rize](https://github.com/g-plane/rize) 博客文章。
+[这里](./introducing-rize.md) 有一篇关于 [rize](https://github.com/g-plane/rize) 博客文章。
 
 ### 其它
 
@@ -74,7 +74,7 @@ GitHub 仓库在 [这里](https://github.com/g-plane/vscode-beefweb)，里面有
 
 ### CMS 切换
 
-我的博客两度进行了 CMS 更换。第一次是由 Hexo 切换到基于 [Nuxt.js](https://nuxtjs.org/) 并加上我自己弄的前端页面的模式。我专门写过一篇博文来介绍这一次切换过程（在 [这里](https://blog.gplane.win/posts/migrate-to-nuxt.html) ）。第二次是从 Nuxt.js 切换到 [VuePress](https://vuepress.vuejs.org/)。其实在我开始使用 Nuxt.js 作为我的博客的基础架构的时候，VuePress 刚开始出现。那时候我也曾想过要不要用 VuePress，不过那时候 VuePress 还不成熟，网上也似乎没有用 VuePress 做博客的案例（VuePress 最初是为简化编写软件文档而生的，并不是用于博客），所以决定先暂时使用 Nuxt.js（Hexo 的使用体验相对没那么好，当然不可否认主题生态比较丰富），等过一段时间再切换到 VuePress。
+我的博客两度进行了 CMS 更换。第一次是由 Hexo 切换到基于 [Nuxt.js](https://nuxtjs.org/) 并加上我自己弄的前端页面的模式。我专门写过一篇博文来介绍这一次切换过程（在 [这里](./migrate-to-nuxt.md) ）。第二次是从 Nuxt.js 切换到 [VuePress](https://vuepress.vuejs.org/)。其实在我开始使用 Nuxt.js 作为我的博客的基础架构的时候，VuePress 刚开始出现。那时候我也曾想过要不要用 VuePress，不过那时候 VuePress 还不成熟，网上也似乎没有用 VuePress 做博客的案例（VuePress 最初是为简化编写软件文档而生的，并不是用于博客），所以决定先暂时使用 Nuxt.js（Hexo 的使用体验相对没那么好，当然不可否认主题生态比较丰富），等过一段时间再切换到 VuePress。
 
 在我从 Nuxt.js 切换到 VuePress 的时候，VuePress 官方正在进行 1.0 版本的开发，使用了插件化的架构，并增加官方的用于博客用途的插件。可惜那时候还是在 alpha 阶段，不想去踩坑所以没有去试。
 
@@ -84,19 +84,19 @@ GitHub 仓库在 [这里](https://github.com/g-plane/vscode-beefweb)，里面有
 
 不包含当前的这一篇 2018 总结，2018 年里我总共发表了 13 篇博文：
 
-- [使用 Laradock 进行 Laravel 应用开发](https://blog.gplane.win/posts/using-laradock.html)
-- [从 Apollo Client 中获取 HTTP 头部信息](https://blog.gplane.win/posts/getting-headers-from-apollo.html)
-- [使用 macOS 一个月以来的一些感受](https://blog.gplane.win/posts/using-macos.html)
-- [在 Karma + webpack 中生成 source map](https://blog.gplane.win/posts/generate-sourcemap-with-webpack-in-karma.html)
-- [Introducing Rize](https://blog.gplane.win/posts/introducing-rize.html)
-- [V8 的 Error 对象与栈追踪的妙用](https://blog.gplane.win/posts/trick-of-using-v8-errors-and-stack-trace.html)
-- [再见 Hexo，你好 Nuxt.js](https://blog.gplane.win/posts/migrate-to-nuxt.html)
-- [关于 yarn.lock 和 package-lock.json](https://blog.gplane.win/posts/about-yarn-lock-and-package-lock-json.html)
-- [转向 MIT](https://blog.gplane.win/posts/switch-to-mit.html)
-- [解决安装 Manjaro 提示设备问题](https://blog.gplane.win/posts/solve-the-problem-of-installing-manjaro.html)
-- [谈谈《来自风平浪静的明天》](https://blog.gplane.win/posts/nagi-no-asukara.html)
-- [在 Minecraft 中实现高度自动化的铁路系统](https://blog.gplane.win/posts/subway-in-minecraft.html)
-- [巧用 TypeScript 的「条件类型」](https://blog.gplane.win/posts/conditional-type-in-ts.html)
+- [使用 Laradock 进行 Laravel 应用开发](./using-laradock.md)
+- [从 Apollo Client 中获取 HTTP 头部信息](./getting-headers-from-apollo.md)
+- [使用 macOS 一个月以来的一些感受](./using-macos.md)
+- [在 Karma + webpack 中生成 source map](./generate-sourcemap-with-webpack-in-karma.md)
+- [Introducing Rize](./introducing-rize.md)
+- [V8 的 Error 对象与栈追踪的妙用](./trick-of-using-v8-errors-and-stack-trace.md)
+- [再见 Hexo，你好 Nuxt.js](./migrate-to-nuxt.md)
+- [关于 yarn.lock 和 package-lock.json](./about-yarn-lock-and-package-lock-json.md)
+- [转向 MIT](./switch-to-mit.md)
+- [解决安装 Manjaro 提示设备问题](./solve-the-problem-of-installing-manjaro.md)
+- [谈谈《来自风平浪静的明天》](./nagi-no-asukara.md)
+- [在 Minecraft 中实现高度自动化的铁路系统](./subway-in-minecraft.md)
+- [巧用 TypeScript 的「条件类型」](./conditional-type-in-ts.md)
 
 最后一篇是在 2 个月前发表的，也就是说我已经 2 个月没发表过新文章了。
 

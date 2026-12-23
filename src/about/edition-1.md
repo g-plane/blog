@@ -1,6 +1,5 @@
 ---
 title: 关于 Pig Fang（第一版）
-layout: Post
 ---
 
 第一次认真写「关于我」这样的页面：）所以这是 Edition One。

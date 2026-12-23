@@ -1,4 +1,5 @@
-minimumReleaseAgeExclude:
-  - hexo-theme-straight
 allowBuilds:
-  hexo-util: false
+  "@parcel/watcher": false
+  dprint: false
+  esbuild: false
+  fsevents: false

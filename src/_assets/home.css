@@ -1,0 +1,32 @@
+@import './shared.css';
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 1024px) {
+  main {
+    padding: 0 calc(50% - 400px);
+  }
+}
+
+.posts {
+  list-style: none;
+  padding: 0;
+}
+
+.post-item {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  a {
+    font-size: 20px;
+    color: var(--primary-color);
+  }
+}
+time {
+  color: #333;
+  letter-spacing: 1px;
+  font-size: 14px;
+  width: 92px;
+}

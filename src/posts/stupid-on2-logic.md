@@ -19,7 +19,7 @@ tags:
 
 ## 尝试
 
-在约半年前，我引入了 amber tree 的概念，（见[《理解 rowan，成为 rowan，超越 rowan》](./diy-rowan.html)一文）并给 semantic tokens 进行改造，让它使用 amber tree 而不是 red tree。由于目前构建符号表用的还是稍慢的 red tree，所以我首先想到的是也对符号表构建过程进行改造，让它也使用 amber tree。
+在约半年前，我引入了 amber tree 的概念，（见[《理解 rowan，成为 rowan，超越 rowan》](./diy-rowan.md)一文）并给 semantic tokens 进行改造，让它使用 amber tree 而不是 red tree。由于目前构建符号表用的还是稍慢的 red tree，所以我首先想到的是也对符号表构建过程进行改造，让它也使用 amber tree。
 
 由于 amber tree 不能访问父节点，但符号表构建过程确实存在访问父节点甚至祖先节点的需要，我的办法是用一个 Vec 作为 stack 来维护这个状态，amber tree 的遍历过程也依赖这个 stack 跟踪遍历。
 

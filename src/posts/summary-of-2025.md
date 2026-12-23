@@ -12,7 +12,7 @@ tags:
 本年的绝大部分时间都被投入在了 [WebAssembly Language Tools](https://github.com/g-plane/wasm-language-tools) 中：
 
 - 完成了包括 GC、Exceptions 等所有 [Wasm 3.0](https://webassembly.org/news/2025-09-17-wasm-3.0/) 特性（也就是 2025 年内已处于 Phase 5 的提案）的支持，Phase 4 和 Phase 3 的提案也部分支持；（支持进度可参见 [WebAssembly 官方的 Features Status 页](https://webassembly.org/features/)）
-- 重写了 parser，由原来基于 winnow 的 parser combinators 构成改成完全手写，并实施了一些性能优化，最终为 parser 带来约 350% 的性能提升；（具体可读 [这篇](./improve-wat-parser-perf.html) 博客文章）
+- 重写了 parser，由原来基于 winnow 的 parser combinators 构成改成完全手写，并实施了一些性能优化，最终为 parser 带来约 350% 的性能提升；（具体可读 [这篇](./improve-wat-parser-perf.md) 博客文章）
 - 借助 Rust 本身对 WebAssembly 的支持，language service 现在已经能通过 Web Worker 在 [VS Code for Web](https://vscode.dev/) 上运行了；
 - 于 12 月在 language service 内部增加了控制流分析，解决了在今年早些时候实现的「未初始化的函数 locals」检查因为基于 syntax tree 实现而导致的不少误报和漏报；（当然 CFA 还被应用在「检查不可达代码」等场景中）
 - 尽管不是我做的，但现在可以通过 Nix 和 AUR 来安装 WebAssembly Language Tools。

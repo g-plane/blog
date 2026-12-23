@@ -1,0 +1,95 @@
+@import './shared.css';
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+  position: relative;
+  &:hover .header-anchor {
+    visibility: visible;
+  }
+}
+
+article a {
+  text-decoration: none;
+  color: var(--primary-color);
+  word-break: keep-all;
+}
+main a:not(.header-anchor) {
+  border-bottom: 1px solid var(--primary-color);
+}
+
+img, video {
+  max-width: 100%;
+}
+
+blockquote {
+  margin: 0;
+  padding: 0 8px;
+  border-left: 4px solid #555;
+  color: #555;
+}
+
+pre, img {
+  border-radius: 8px;
+}
+
+pre {
+  padding: 4px 8px;
+}
+code, code[class^="language-"] {
+  font-size: 16px;
+  font-family: 'Fira Code', monospace;
+}
+:where(h1, h2, h3, h4, h5, h6, p) code {
+  border: 1px solid rgba(42, 52, 57, 0.15);
+  border-radius: 4px;
+  padding: 0.2rem;
+  background: #f1f1f1;
+}
+:where(h1, h2, h3, h4, h5, h6) code {
+  font-size: 1em;
+}
+
+table {
+  border-spacing: 0;
+  font-size: 1rem;
+}
+th {
+  background: #f1f1f1;
+}
+th, td {
+  border: 1px solid #e1e3ea;
+  padding: 0.25rem 0.9rem;
+}
+
+.post-title {
+  text-align: center;
+  font-size: 28px;
+}
+
+.post-info {
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.header-anchor {
+  position: absolute;
+  font-size: 18px;
+  left: -20px;
+  width: 20px;
+  visibility: hidden;
+}
+
+.footnotes {
+  list-style: none;
+  padding: 0;
+}
+.footnote {
+  display: flex;
+  align-items: center;
+  gap: 0 4px;
+  & p {
+    margin: 0;
+  }
+}

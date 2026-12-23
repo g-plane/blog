@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans:ital@0;1&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/_assets/post.css">
+    <meta name="description" content="{{ description }}">
+    <meta name="keywords" content="{{ keywords }}{{ for tag of tags }}, {{ tag }}{{ /for }}">
+    <title>{{ title }} | Pig Fang</title>
+    <link rel="shortcut icon" href="/images/favicon.webp">
+  </head>
+  <body>
+    {{ include '_partial/header.vto' }}
+    <main>
+      <h1 class="post-title">{{ title }}</h1>
+      <div class="post-info">
+        {{ date |> date }}
+      </div>
+      <nav toc="content"></nav>
+      <article>
+        {{ content }}
+      </article>
+      {{ if footnotes.length }}
+        <hr>
+        <ul class="footnotes">
+          {{ for note of footnotes }}
+            <li id="{{ note.id }}">
+              <div class="footnote">
+                <span>{{ note.label }}:</span>
+                {{ note.content }}
+                <p>
+                  {{ for refId of note.refIds }}
+                    <a href="#{{ refId }}">↩</a>
+                  {{ /for }}
+                </p>
+              </div>
+            </li>
+          {{ /for }}
+        </ul>
+      {{ /if }}
+    </main>
+    {{ include '_partial/footer.vto' }}
+  </body>
+</html>

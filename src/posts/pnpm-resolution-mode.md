@@ -39,11 +39,9 @@ resolution-mode 影响的是 pnpm 的版本解析。适当的配置可以减少�
 ora 库[^2]有多个依赖，但我们在这里只需要关注 ora 本身以及它的其中一个依赖 chalk[^3] 的版本，并通过 pnpm 生成的 lock file 来得知它们被解析到哪个版本。
 
 - 当 resolution-mode 设为 highest 时：ora 的版本被解析为 6.3.1，chalk 的版本被解析为 5.3.0。两个库都被解析到最新版本。
-- 当 resolution-mode 设为 time-based 时：ora 的版本被解析为 6.2.0，chalk 的版本被解析为 5.2.0。ora 能满足语义化版本的最老版本是 6.2.0，而 ora 6.2.0 的发布时间为 2023/3/19 18:13:22，在此时间之前 chalk 最新版本是 5.2.0。（尽管 ora 的 package.json 文件里声明的是 "chalk": "^5.0.0"）
+- 当 resolution-mode 设为 time-based 时：ora 的版本被解析为 6.2.0，chalk 的版本被解析为 5.2.0。ora 能满足语义化版本的最老版本是 6.2.0，而 ora 6.2.0 的发布时间为 2023/3/19 18:13:22，在此时间之前 chalk 最新版本是 5.2.0。（尽管 ora 的 package.json 文件里声明的是 `"chalk": "^5.0.0"`）
 - 当 resolution-mode 设为 lowest-direct 时：ora 的版本被解析为 6.2.0，chalk 的版本被解析为 5.3.0。可以看到即使 ora 作为项目的直接依赖被解析为 6.2.0，但它的依赖 chalk 被解析到最新版本即 5.3.0。
 
 [^1]: [pnpm 关于 resolution-mode 的文档](https://pnpm.io/npmrc#resolution-mode)
-
 [^2]: [ora 的所有版本](https://www.npmjs.com/package/ora?activeTab=versions)
-
 [^3]: [chalk 的所有版本](https://www.npmjs.com/package/chalk?activeTab=versions)
