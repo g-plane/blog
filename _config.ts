@@ -25,31 +25,34 @@ const site = lume(
   },
 )
 
-site.use(markdownFootnotes())
-site.use(lightningcss())
-site.use(feed({ output: '/rss.xml' }))
-site.use(date())
-site.use(imageSize())
-site.use(minifyHtml())
-site.use(resolveUrls())
-site.use(inline())
-site.use(googleFonts({
-  cssFile: '_assets/fonts.css',
-  subsets: ['latin', 'latin-ext'],
-  fonts: {
-    'Fira Sans': 'https://fonts.googleapis.com/css2?family=Fira+Sans:ital@0;1&display=swap',
-    'Fira Code': 'https://fonts.googleapis.com/css2?family=Fira+Code',
-  },
-}))
+site
+  .use(googleFonts({
+    cssFile: '_assets/fonts.css',
+    subsets: ['latin', 'latin-ext'],
+    fonts: {
+      'Fira Sans': 'https://fonts.googleapis.com/css2?family=Fira+Sans:ital@0;1&display=swap',
+      'Fira Code': 'https://fonts.googleapis.com/css2?family=Fira+Code',
+    },
+  }))
+  .use(markdownFootnotes())
+  .use(feed({ output: '/rss.xml' }))
+  .use(date())
+  .use(imageSize())
+  .use(lightningcss())
+  .use(resolveUrls())
+  .use(inline())
+  .use(minifyHtml())
 
-site.add('_assets')
-site.add('images')
+site
+  .add('_assets')
+  .add('images')
 
-site.data('lang', 'zh-CN')
-site.data('description', 'The personal blog of Pig Fang.')
-site.data('keywords', 'Pig Fang, GPlane, g-plane')
-site.data('layout', 'post.vto', '/posts')
-site.data('layout', 'post.vto', '/about')
+site
+  .data('lang', 'zh-CN')
+  .data('description', 'The personal blog of Pig Fang.')
+  .data('keywords', 'Pig Fang, GPlane, g-plane')
+  .data('layout', 'post.vto', '/posts')
+  .data('layout', 'post.vto', '/about')
 
 site.process(['.html'], (pages) => {
   pages.forEach(({ document }) => {
