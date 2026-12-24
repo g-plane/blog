@@ -3,4 +3,3 @@ allowBuilds:
   dprint: false
   esbuild: false
   fsevents: false
-  workerd: false
