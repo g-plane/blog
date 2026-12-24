@@ -1,6 +1,7 @@
 import lume from '@lumeland/lume'
 import date from '@lumeland/plugin-date'
 import feed from '@lumeland/plugin-feed'
+import googleFonts from '@lumeland/plugin-google-fonts'
 import imageSize from '@lumeland/plugin-image-size'
 import inline from '@lumeland/plugin-inline'
 import lightningcss from '@lumeland/plugin-lightningcss'
@@ -32,6 +33,14 @@ site.use(imageSize())
 site.use(minifyHtml())
 site.use(resolveUrls())
 site.use(inline())
+site.use(googleFonts({
+  cssFile: '_assets/fonts.css',
+  subsets: ['latin', 'latin-ext'],
+  fonts: {
+    'Fira Sans': 'https://fonts.googleapis.com/css2?family=Fira+Sans:ital@0;1&display=swap',
+    'Fira Code': 'https://fonts.googleapis.com/css2?family=Fira+Code',
+  },
+}))
 
 site.add('_assets')
 site.add('images')

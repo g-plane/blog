@@ -11,6 +11,7 @@
     "@lumeland/lume": "^4.0.3",
     "@lumeland/plugin-date": "^1.0.0",
     "@lumeland/plugin-feed": "^1.0.0",
+    "@lumeland/plugin-google-fonts": "^1.0.0",
     "@lumeland/plugin-image-size": "^1.0.0",
     "@lumeland/plugin-inline": "^1.0.0",
     "@lumeland/plugin-lightningcss": "^1.0.0",
