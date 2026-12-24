@@ -2,6 +2,7 @@ import lume from '@lumeland/lume'
 import date from '@lumeland/plugin-date'
 import feed from '@lumeland/plugin-feed'
 import imageSize from '@lumeland/plugin-image-size'
+import inline from '@lumeland/plugin-inline'
 import lightningcss from '@lumeland/plugin-lightningcss'
 import markdownFootnotes from '@lumeland/plugin-markdown-footnotes'
 import minifyHtml from '@lumeland/plugin-minify-html'
@@ -30,6 +31,7 @@ site.use(date())
 site.use(imageSize())
 site.use(minifyHtml())
 site.use(resolveUrls())
+site.use(inline())
 
 site.add('_assets')
 site.add('images')

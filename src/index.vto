@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/_assets/home.css">
+    <link rel="stylesheet" href="/_assets/home.css" inline>
     <meta name="description" content="{{ description }}">
     <meta name="keywords" content="{{ keywords }}">
     <title>Pig Fang</title>
@@ -15,9 +15,9 @@
   <body>
     {{ include '_partial/header.vto' }}
     <main>
-      <ul class="posts">
+      <ul>
         {{ for post of search.pages('url^=/posts/', 'date=desc') }}
-          <li class="post-item">
+          <li>
             <time>{{ post.date |> date }}</time>
             <a href="{{ post.url }}">{{ post.title }}</a>
           </li>

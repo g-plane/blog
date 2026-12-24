@@ -10,12 +10,11 @@ main {
   }
 }
 
-.posts {
+ul {
   list-style: none;
   padding: 0;
 }
-
-.post-item {
+li {
   margin-bottom: 16px;
   display: flex;
   align-items: center;
