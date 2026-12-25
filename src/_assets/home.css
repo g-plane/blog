@@ -6,7 +6,7 @@ main {
 }
 @media (min-width: 1024px) {
   main {
-    padding: 0 calc(50% - 400px);
+    padding: 0 calc(50% - 300px);
   }
 }
 
@@ -15,9 +15,9 @@ ul {
   padding: 0;
 }
 li {
-  margin-bottom: 16px;
+  margin-bottom: 24px;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   a {
     font-size: 20px;
     color: var(--primary-color);
@@ -27,5 +27,5 @@ time {
   color: #333;
   letter-spacing: 1px;
   font-size: 14px;
-  width: 92px;
+  line-height: 1rem;
 }

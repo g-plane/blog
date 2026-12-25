@@ -16,8 +16,8 @@
       <ul>
         {{ for post of search.pages('url^=/posts/', 'date=desc') }}
           <li>
-            <time>{{ post.date |> date }}</time>
             <a href="{{ post.url }}">{{ post.title }}</a>
+            <time>{{ post.date |> date }}</time>
           </li>
         {{ /for }}
       </ul>
