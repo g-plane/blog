@@ -56,11 +56,10 @@ site
 
 site.process(['.html'], (pages) => {
   pages.forEach(({ document }) => {
-    document.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach((heading) => {
+    document.querySelectorAll('h2, h3, h4, h5, h6').forEach((heading) => {
       const slug = heading.textContent.replaceAll(' ', '-')
       heading.id = slug
       const link = document.createElement('a')
-      link.setAttribute('class', 'header-anchor')
       link.setAttribute('href', `#${slug}`)
       link.textContent = '¶'
       heading.prepend(link)

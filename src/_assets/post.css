@@ -1,20 +1,28 @@
 @import './shared.css';
 
+main a {
+  color: var(--primary-color);
+  border-bottom: 1px solid var(--primary-color);
+  text-decoration: none;
+  word-break: keep-all;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-weight: 400;
   position: relative;
-  &:hover .header-anchor {
+  & > a {
+    --width: 20px;
+    position: absolute;
+    font-size: 18px;
+    left: calc(var(--width) * -1);
+    width: var(--width);
+    visibility: hidden;
+    text-align: center;
+    border-bottom: none;
+  }
+  &:hover > a {
     visibility: visible;
   }
-}
-
-article a {
-  text-decoration: none;
-  color: var(--primary-color);
-  word-break: keep-all;
-}
-main a:not(.header-anchor) {
-  border-bottom: 1px solid var(--primary-color);
 }
 
 img, video {
@@ -71,14 +79,6 @@ th, td {
   color: #555;
   font-size: 14px;
   line-height: 1.4;
-}
-
-.header-anchor {
-  position: absolute;
-  font-size: 18px;
-  left: -20px;
-  width: 20px;
-  visibility: hidden;
 }
 
 .footnotes {
