@@ -69,12 +69,13 @@ th, td {
   padding: 0.25rem 0.9rem;
 }
 
-.post-title {
+h1 {
   text-align: center;
   font-size: 28px;
 }
 
-.post-info {
+time {
+  display: block;
   text-align: center;
   color: #555;
   font-size: 14px;
