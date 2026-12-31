@@ -72,6 +72,8 @@ tags:
 
 看过[《午夜的倾心旋律》](https://bgm.tv/subject/453901)漫画和[《恶女不才，请多关照 ～雏宫蝶鼠换身传～》](https://bgm.tv/subject/337906)小说，但都只看过一部分并且后来暂停。
 
+今年听过最好听的动画歌曲是[《グロウアップショウ ～ひまわりのサーカス団～》](https://bgm.tv/subject/570583)OP——NOMELON NOLEMON 的《ユラリユレル》，动画本身也是很好的。
+
 购买了[《美国卡车模拟》](https://store.steampowered.com/app/270880/American_Truck_Simulator/)（不含任何 DLC）；买并玩上了期待已久的 [欧卡客运 DLC](https://store.steampowered.com/app/3809270/Euro_Truck_Simulator_2_Coaches/)。
 
 ---
