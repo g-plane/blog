@@ -47,7 +47,11 @@ tags:
 
 11 月收到了来自 Cloudflare 为 Vite 生态系统的一次性赞助，[他们的博客也提及了这次赞助](https://blog.cloudflare.com/launching-vite-ecosystem-fund#contributions-to-ecosystem-recipients)。（麻麻我上电视啦）
 
-今年 archive 了 6 个 GitHub 仓库，它们不再被维护：
+今年新创建了 1 个仓库：
+
+- [tree-sitter-wat](https://github.com/g-plane/tree-sitter-wat)
+
+另外 archive 了 6 个 GitHub 仓库，它们不再被维护：
 
 - [pazza](https://github.com/g-plane/pazza)
 - [pnpm-docker](https://github.com/g-plane/pnpm-docker)
