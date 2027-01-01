@@ -7,6 +7,8 @@ tags:
 
 ## Coding
 
+2026 年是我 GitHub 账号注册的 10 周年，也是我学习 Web 前端的 10 周年。
+
 本年在 GitHub 上有超过 1200 次 contributions，完整时间线可前往 [我的 GitHub 个人资料页](https://github.com/g-plane?tab=overview&from=2026-12-01&to=2026-12-31) 查看。
 
 ### WebAssembly Language Tools
@@ -47,7 +49,7 @@ tags:
 
 11 月收到了来自 Cloudflare 为 Vite 生态系统的一次性赞助，[他们的博客也提及了这次赞助](https://blog.cloudflare.com/launching-vite-ecosystem-fund#contributions-to-ecosystem-recipients)。（麻麻我上电视啦）
 
-今年新创建了 1 个仓库：
+今年新创建了 1 个 GitHub 仓库：
 
 - [tree-sitter-wat](https://github.com/g-plane/tree-sitter-wat)
 
@@ -75,6 +77,14 @@ tags:
 今年听过最好听的动画歌曲是[《グロウアップショウ ～ひまわりのサーカス団～》](https://bgm.tv/subject/570583)OP——NOMELON NOLEMON 的《ユラリユレル》，动画本身也是很好的。
 
 购买了[《美国卡车模拟》](https://store.steampowered.com/app/270880/American_Truck_Simulator/)（不含任何 DLC）；买并玩上了期待已久的 [欧卡客运 DLC](https://store.steampowered.com/app/3809270/Euro_Truck_Simulator_2_Coaches/)。
+
+## 生活
+
+10 月 4 日在农村过夜，那晚观测了在城市难以见到的布满星星的夜空。凑巧的是，那天有土星冲日，土星非常亮，但我并非事先知道这个天文现象。（甚至没听说过这个概念）那天晚上还看到了几次流星，也是人生中第一次亲眼看到流星。借助手机上的观星软件，我还看到了牛郎、织女等星星。
+
+在那晚看到流星后，我在观星软件上注意到 12 月 14 日有双子座流星雨，但那几天的天气都不太好。别说流星了，星星都不怎么看到。也就只有在 12 月 15 日早上 6 点起来看到金星、木星、火星。
+
+虽然我不是天文爱好者，但自从 10 月那次观星之后，每当在夜空中看到明亮的星星时，我都会拿出手机看看这是什么星星，也会尝试在百科上大致了解它。
 
 ---
 
